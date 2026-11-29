@@ -7802,8 +7802,8 @@
       "odds": -111,
       "grade": "A",
       "type": "pra",
-      "result": "Pending",
-      "pl": null,
+      "result": "Loss",
+      "pl": -1.0,
       "meta": {
         "kind": "prop",
         "player": "Tre Jones",
@@ -7825,8 +7825,8 @@
       "odds": -104,
       "grade": "B",
       "type": "pra",
-      "result": "Pending",
-      "pl": null,
+      "result": "Loss",
+      "pl": -1.0,
       "meta": {
         "kind": "prop",
         "player": "Buddy Hield",
@@ -7848,8 +7848,8 @@
       "odds": -113,
       "grade": "A",
       "type": "pts",
-      "result": "Pending",
-      "pl": null,
+      "result": "Win",
+      "pl": 0.88,
       "meta": {
         "kind": "prop",
         "player": "Nate Ament",
@@ -7871,8 +7871,8 @@
       "odds": -113,
       "grade": "A",
       "type": "pra",
-      "result": "Pending",
-      "pl": null,
+      "result": "Loss",
+      "pl": -1.0,
       "meta": {
         "kind": "prop",
         "player": "Ryan Rollins",
@@ -7894,8 +7894,8 @@
       "odds": -150,
       "grade": "A",
       "type": "ast",
-      "result": "Pending",
-      "pl": null,
+      "result": "Win",
+      "pl": 0.67,
       "meta": {
         "kind": "prop",
         "player": "Anfernee Simons",
@@ -7917,8 +7917,8 @@
       "odds": -115,
       "grade": "A",
       "type": "pra",
-      "result": "Pending",
-      "pl": null,
+      "result": "Win",
+      "pl": 0.87,
       "meta": {
         "kind": "prop",
         "player": "Jabari Walker",
@@ -7933,6 +7933,97 @@
       "open_odds": -115,
       "close_odds": -115,
       "close_line": 18.5
+    },
+    {
+      "date": "2026-11-29",
+      "pick": "Allen Graves Under 9.5 pts",
+      "odds": -111,
+      "grade": "A",
+      "type": "pts",
+      "result": "Pending",
+      "pl": null,
+      "meta": {
+        "kind": "prop",
+        "player": "Allen Graves",
+        "prop_type": "pts",
+        "line": 9.5,
+        "direction": "Under",
+        "opp_full": "Denver Nuggets"
+      },
+      "commence": "2026-11-29T23:10:00Z",
+      "ev": 0.1048,
+      "p": 0.5812,
+      "open_odds": -111,
+      "close_odds": -111,
+      "close_line": 9.5
+    },
+    {
+      "date": "2026-11-29",
+      "pick": "Over 205.5 (ORL @ DET total)",
+      "odds": -107,
+      "grade": "A",
+      "type": "total",
+      "result": "Pending",
+      "pl": null,
+      "meta": {
+        "kind": "total",
+        "direction": "Over",
+        "line": 205.5,
+        "home_full": "Detroit Pistons",
+        "away_full": "Orlando Magic"
+      },
+      "commence": "2026-11-29T23:10:00Z",
+      "ev": 0.1313,
+      "p": 0.5848,
+      "open_odds": -107,
+      "close_odds": -107,
+      "close_line": 205.5
+    },
+    {
+      "date": "2026-11-29",
+      "pick": "Keaton Wagler Over 12.5 PRA",
+      "odds": -111,
+      "grade": "A",
+      "type": "pra",
+      "result": "Pending",
+      "pl": null,
+      "meta": {
+        "kind": "prop",
+        "player": "Keaton Wagler",
+        "prop_type": "pra",
+        "line": 12.5,
+        "direction": "Over",
+        "opp_full": "Golden State Warriors"
+      },
+      "commence": "2026-11-30T01:40:00Z",
+      "ev": 0.0849,
+      "p": 0.5707,
+      "open_odds": -111,
+      "close_odds": -111,
+      "close_line": 12.5
+    },
+    {
+      "date": "2026-11-29",
+      "pick": "Terrence Shannon Jr. Under 25.5 PRA",
+      "odds": -120,
+      "grade": "A",
+      "type": "pra",
+      "result": "Pending",
+      "pl": null,
+      "meta": {
+        "kind": "prop",
+        "player": "Terrence Shannon Jr.",
+        "prop_type": "pra",
+        "line": 25.5,
+        "direction": "Under",
+        "opp_full": "Sacramento Kings"
+      },
+      "commence": "2026-11-30T02:10:00Z",
+      "ev": 0.13,
+      "p": 0.6164,
+      "open_odds": -120,
+      "close_odds": -120,
+      "close_line": 25.5
     }
   ]
 }

@@ -8031,8 +8031,8 @@
       "odds": -106,
       "grade": "B",
       "type": "spread",
-      "result": "Pending",
-      "pl": null,
+      "result": "Win",
+      "pl": 0.94,
       "meta": {
         "kind": "spread",
         "line": 8.5,
@@ -8054,8 +8054,8 @@
       "odds": 100,
       "grade": "A",
       "type": "pts",
-      "result": "Pending",
-      "pl": null,
+      "result": "Loss",
+      "pl": -1.0,
       "meta": {
         "kind": "prop",
         "player": "Julian Champagnie",
@@ -8070,6 +8070,96 @@
       "open_odds": 100,
       "close_odds": 100,
       "close_line": 9.5
+    },
+    {
+      "date": "2026-12-05",
+      "pick": "Over 205.5 (BOS @ DET total)",
+      "odds": -105,
+      "grade": "A",
+      "type": "total",
+      "result": "Pending",
+      "pl": null,
+      "meta": {
+        "kind": "total",
+        "direction": "Over",
+        "line": 205.5,
+        "home_full": "Detroit Pistons",
+        "away_full": "Boston Celtics"
+      },
+      "commence": "2026-12-06T00:40:00Z",
+      "ev": 0.1288,
+      "p": 0.5782,
+      "open_odds": -105,
+      "close_odds": -105,
+      "close_line": 205.5
+    },
+    {
+      "date": "2026-12-05",
+      "pick": "Sam Hauser Over 6.5 pts",
+      "odds": 111,
+      "grade": "A",
+      "type": "pts",
+      "result": "Pending",
+      "pl": null,
+      "meta": {
+        "kind": "prop",
+        "player": "Sam Hauser",
+        "prop_type": "pts",
+        "line": 6.5,
+        "direction": "Over",
+        "opp_full": "Detroit Pistons"
+      },
+      "commence": "2026-12-06T00:40:00Z",
+      "ev": 0.1042,
+      "p": 0.5233,
+      "open_odds": 111,
+      "close_odds": 111,
+      "close_line": 6.5
+    },
+    {
+      "date": "2026-12-05",
+      "pick": "MEM +3.5 (MEM @ POR spread)",
+      "odds": -104,
+      "grade": "A",
+      "type": "spread",
+      "result": "Pending",
+      "pl": null,
+      "meta": {
+        "kind": "spread",
+        "line": 3.5,
+        "team_full": "Memphis Grizzlies",
+        "opp_full": "Portland Trail Blazers",
+        "home_full": "Portland Trail Blazers",
+        "away_full": "Memphis Grizzlies"
+      },
+      "commence": "2026-12-06T03:10:00Z",
+      "ev": 0.0866,
+      "p": 0.5539,
+      "open_odds": -104,
+      "close_odds": -104,
+      "close_line": 3.5
+    },
+    {
+      "date": "2026-12-05",
+      "pick": "Under 223.5 (MEM @ POR total)",
+      "odds": -110,
+      "grade": "B",
+      "type": "total",
+      "result": "Pending",
+      "pl": null,
+      "meta": {
+        "kind": "total",
+        "direction": "Under",
+        "line": 223.5,
+        "home_full": "Portland Trail Blazers",
+        "away_full": "Memphis Grizzlies"
+      },
+      "commence": "2026-12-06T03:10:00Z",
+      "ev": 0.0521,
+      "p": 0.5511,
+      "open_odds": -110,
+      "close_odds": -110,
+      "close_line": 223.5
     }
   ]
 }

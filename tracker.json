@@ -8298,6 +8298,97 @@
       "open_odds": 126,
       "close_odds": 126,
       "close_line": 2.5
+    },
+    {
+      "date": "2026-12-08",
+      "pick": "Sam Hauser Over 1.5 3PM",
+      "odds": -114,
+      "grade": "A",
+      "type": "3pm",
+      "result": "Pending",
+      "pl": null,
+      "meta": {
+        "kind": "prop",
+        "player": "Sam Hauser",
+        "prop_type": "3pm",
+        "line": 1.5,
+        "direction": "Over",
+        "opp_full": "Atlanta Hawks"
+      },
+      "commence": "2026-12-09T00:10:00Z",
+      "ev": 0.0575,
+      "p": 0.5633,
+      "open_odds": -114,
+      "close_odds": -114,
+      "close_line": 1.5
+    },
+    {
+      "date": "2026-12-08",
+      "pick": "Neemias Queta Over 0.5 3PM",
+      "odds": 670,
+      "grade": "A",
+      "type": "3pm",
+      "result": "Pending",
+      "pl": null,
+      "meta": {
+        "kind": "prop",
+        "player": "Neemias Queta",
+        "prop_type": "3pm",
+        "line": 0.5,
+        "direction": "Over",
+        "opp_full": "Atlanta Hawks"
+      },
+      "commence": "2026-12-09T00:10:00Z",
+      "ev": 0.1156,
+      "p": 0.1449,
+      "open_odds": 670,
+      "close_odds": 670,
+      "close_line": 0.5
+    },
+    {
+      "date": "2026-12-08",
+      "pick": "MEM ML (SAS @ MEM moneyline)",
+      "odds": 283,
+      "grade": "B",
+      "type": "moneyline",
+      "result": "Pending",
+      "pl": null,
+      "meta": {
+        "kind": "ml",
+        "team_full": "Memphis Grizzlies",
+        "opp_full": "San Antonio Spurs",
+        "home_full": "Memphis Grizzlies",
+        "away_full": "San Antonio Spurs"
+      },
+      "commence": "2026-12-09T02:40:00Z",
+      "ev": 0.0776,
+      "p": 0.2814,
+      "open_odds": 283,
+      "close_odds": 283,
+      "close_line": null
+    },
+    {
+      "date": "2026-12-08",
+      "pick": "Julian Champagnie Over 9.5 pts",
+      "odds": 105,
+      "grade": "B",
+      "type": "pts",
+      "result": "Pending",
+      "pl": null,
+      "meta": {
+        "kind": "prop",
+        "player": "Julian Champagnie",
+        "prop_type": "pts",
+        "line": 9.5,
+        "direction": "Over",
+        "opp_full": "Memphis Grizzlies"
+      },
+      "commence": "2026-12-09T02:40:00Z",
+      "ev": 0.0465,
+      "p": 0.5105,
+      "open_odds": 105,
+      "close_odds": 105,
+      "close_line": 9.5
     }
   ]
 }

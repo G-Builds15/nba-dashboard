@@ -8364,7 +8364,7 @@
       "ev": 0.0776,
       "p": 0.2814,
       "open_odds": 283,
-      "close_odds": 283,
+      "close_odds": 322,
       "close_line": null
     },
     {
@@ -8387,8 +8387,54 @@
       "ev": 0.0465,
       "p": 0.5105,
       "open_odds": 105,
-      "close_odds": 105,
+      "close_odds": -106,
+      "close_line": 8.5
+    },
+    {
+      "date": "2026-12-08",
+      "pick": "MEM +9.5 (SAS @ MEM spread)",
+      "odds": -105,
+      "grade": "B",
+      "type": "spread",
+      "result": "Pending",
+      "pl": null,
+      "meta": {
+        "kind": "spread",
+        "line": 9.5,
+        "team_full": "Memphis Grizzlies",
+        "opp_full": "San Antonio Spurs",
+        "home_full": "Memphis Grizzlies",
+        "away_full": "San Antonio Spurs"
+      },
+      "commence": "2026-12-09T02:40:00Z",
+      "ev": 0.0573,
+      "p": 0.5416,
+      "open_odds": -105,
+      "close_odds": -105,
       "close_line": 9.5
+    },
+    {
+      "date": "2026-12-08",
+      "pick": "Julian Champagnie Over 13.5 PRA",
+      "odds": -128,
+      "grade": "A",
+      "type": "pra",
+      "result": "Pending",
+      "pl": null,
+      "meta": {
+        "kind": "prop",
+        "player": "Julian Champagnie",
+        "prop_type": "pra",
+        "line": 13.5,
+        "direction": "Over",
+        "opp_full": "Memphis Grizzlies"
+      },
+      "commence": "2026-12-09T02:40:00Z",
+      "ev": 0.0783,
+      "p": 0.6054,
+      "open_odds": -128,
+      "close_odds": -128,
+      "close_line": 13.5
     }
   ]
 }

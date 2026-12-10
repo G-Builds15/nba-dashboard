@@ -8456,7 +8456,7 @@
       "ev": 0.0916,
       "p": 0.5999,
       "open_odds": -122,
-      "close_odds": -122,
+      "close_odds": -124,
       "close_line": 1.5
     },
     {
@@ -8478,7 +8478,7 @@
       "ev": 0.1002,
       "p": 0.406,
       "open_odds": 171,
-      "close_odds": 171,
+      "close_odds": 166,
       "close_line": null
     },
     {
@@ -8589,7 +8589,7 @@
       "ev": 0.1292,
       "p": 0.4686,
       "open_odds": 141,
-      "close_odds": 141,
+      "close_odds": 136,
       "close_line": null
     },
     {
@@ -8612,7 +8612,7 @@
       "ev": 0.1102,
       "p": 0.6009,
       "open_odds": -118,
-      "close_odds": -118,
+      "close_odds": -132,
       "close_line": 7.5
     },
     {
@@ -8635,7 +8635,7 @@
       "ev": 0.1362,
       "p": 0.5792,
       "open_odds": -104,
-      "close_odds": -104,
+      "close_odds": -125,
       "close_line": 6.5
     },
     {
@@ -8658,8 +8658,76 @@
       "ev": 0.155,
       "p": 0.5888,
       "open_odds": -104,
-      "close_odds": -104,
+      "close_odds": -106,
       "close_line": 18.5
+    },
+    {
+      "date": "2026-12-10",
+      "pick": "Over 207.5 (NYK @ CHA total)",
+      "odds": -105,
+      "grade": "A",
+      "type": "total",
+      "result": "Pending",
+      "pl": null,
+      "meta": {
+        "kind": "total",
+        "direction": "Over",
+        "line": 207.5,
+        "home_full": "Charlotte Hornets",
+        "away_full": "New York Knicks"
+      },
+      "commence": "2026-12-11T00:10:00Z",
+      "ev": 0.1044,
+      "p": 0.5657,
+      "open_odds": -105,
+      "close_odds": -105,
+      "close_line": 207.5
+    },
+    {
+      "date": "2026-12-10",
+      "pick": "WAS +5.5 (IND @ WAS spread)",
+      "odds": -102,
+      "grade": "A",
+      "type": "spread",
+      "result": "Pending",
+      "pl": null,
+      "meta": {
+        "kind": "spread",
+        "line": 5.5,
+        "team_full": "Washington Wizards",
+        "opp_full": "Indiana Pacers",
+        "home_full": "Washington Wizards",
+        "away_full": "Indiana Pacers"
+      },
+      "commence": "2026-12-11T00:10:00Z",
+      "ev": 0.1629,
+      "p": 0.5872,
+      "open_odds": -102,
+      "close_odds": -102,
+      "close_line": 5.5
+    },
+    {
+      "date": "2026-12-10",
+      "pick": "Kenrich Williams Over 7.5 pts",
+      "odds": 104,
+      "grade": "A",
+      "type": "pts",
+      "result": "Pending",
+      "pl": null,
+      "meta": {
+        "kind": "prop",
+        "player": "Kenrich Williams",
+        "prop_type": "pts",
+        "line": 7.5,
+        "direction": "Over",
+        "opp_full": "Phoenix Suns"
+      },
+      "commence": "2026-12-11T02:10:00Z",
+      "ev": 0.0943,
+      "p": 0.5364,
+      "open_odds": 104,
+      "close_odds": 104,
+      "close_line": 7.5
     }
   ]
 }

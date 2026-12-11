@@ -8442,8 +8442,8 @@
       "odds": -122,
       "grade": "A",
       "type": "reb",
-      "result": "Pending",
-      "pl": null,
+      "result": "Loss",
+      "pl": -1.0,
       "meta": {
         "kind": "prop",
         "player": "Dennis Schroder",
@@ -8465,8 +8465,8 @@
       "odds": 171,
       "grade": "A",
       "type": "moneyline",
-      "result": "Pending",
-      "pl": null,
+      "result": "Win",
+      "pl": 1.71,
       "meta": {
         "kind": "ml",
         "team_full": "Washington Wizards",
@@ -8487,8 +8487,8 @@
       "odds": -106,
       "grade": "A",
       "type": "total",
-      "result": "Pending",
-      "pl": null,
+      "result": "Win",
+      "pl": 0.94,
       "meta": {
         "kind": "total",
         "direction": "Under",
@@ -8509,8 +8509,8 @@
       "odds": 146,
       "grade": "A",
       "type": "ast",
-      "result": "Pending",
-      "pl": null,
+      "result": "Loss",
+      "pl": -1.0,
       "meta": {
         "kind": "prop",
         "player": "Saddiq Bey",
@@ -8532,8 +8532,8 @@
       "odds": -110,
       "grade": "A",
       "type": "total",
-      "result": "Pending",
-      "pl": null,
+      "result": "Win",
+      "pl": 0.91,
       "meta": {
         "kind": "total",
         "direction": "Under",
@@ -8554,8 +8554,8 @@
       "odds": 227,
       "grade": "A",
       "type": "moneyline",
-      "result": "Pending",
-      "pl": null,
+      "result": "Loss",
+      "pl": -1.0,
       "meta": {
         "kind": "ml",
         "team_full": "Milwaukee Bucks",
@@ -8576,8 +8576,8 @@
       "odds": 141,
       "grade": "A",
       "type": "moneyline",
-      "result": "Pending",
-      "pl": null,
+      "result": "Loss",
+      "pl": -1.0,
       "meta": {
         "kind": "ml",
         "team_full": "Phoenix Suns",
@@ -8598,8 +8598,8 @@
       "odds": -118,
       "grade": "A",
       "type": "reb",
-      "result": "Pending",
-      "pl": null,
+      "result": "Loss",
+      "pl": -1.0,
       "meta": {
         "kind": "prop",
         "player": "Khaman Maluach",
@@ -8621,8 +8621,8 @@
       "odds": -104,
       "grade": "A",
       "type": "ast",
-      "result": "Pending",
-      "pl": null,
+      "result": "Loss",
+      "pl": -1.0,
       "meta": {
         "kind": "prop",
         "player": "Austin Reaves",
@@ -8644,8 +8644,8 @@
       "odds": -104,
       "grade": "A",
       "type": "pra",
-      "result": "Pending",
-      "pl": null,
+      "result": "Loss",
+      "pl": -1.0,
       "meta": {
         "kind": "prop",
         "player": "Collin Sexton",
@@ -8667,8 +8667,8 @@
       "odds": -105,
       "grade": "A",
       "type": "total",
-      "result": "Pending",
-      "pl": null,
+      "result": "Win",
+      "pl": 0.95,
       "meta": {
         "kind": "total",
         "direction": "Over",
@@ -8689,8 +8689,8 @@
       "odds": -102,
       "grade": "A",
       "type": "spread",
-      "result": "Pending",
-      "pl": null,
+      "result": "Win",
+      "pl": 0.98,
       "meta": {
         "kind": "spread",
         "line": 5.5,
@@ -8712,8 +8712,8 @@
       "odds": 104,
       "grade": "A",
       "type": "pts",
-      "result": "Pending",
-      "pl": null,
+      "result": "Win",
+      "pl": 1.04,
       "meta": {
         "kind": "prop",
         "player": "Kenrich Williams",
@@ -8728,6 +8728,52 @@
       "open_odds": 104,
       "close_odds": 104,
       "close_line": 7.5
+    },
+    {
+      "date": "2026-12-11",
+      "pick": "BOS +1.5 (SAS @ BOS spread)",
+      "odds": -102,
+      "grade": "A",
+      "type": "spread",
+      "result": "Pending",
+      "pl": null,
+      "meta": {
+        "kind": "spread",
+        "line": 1.5,
+        "team_full": "Boston Celtics",
+        "opp_full": "San Antonio Spurs",
+        "home_full": "Boston Celtics",
+        "away_full": "San Antonio Spurs"
+      },
+      "commence": "2026-12-12T01:10:00Z",
+      "ev": 0.1951,
+      "p": 0.6034,
+      "open_odds": -102,
+      "close_odds": -102,
+      "close_line": 1.5
+    },
+    {
+      "date": "2026-12-11",
+      "pick": "Devin Vassell Over 2.5 ast",
+      "odds": 124,
+      "grade": "A",
+      "type": "ast",
+      "result": "Pending",
+      "pl": null,
+      "meta": {
+        "kind": "prop",
+        "player": "Devin Vassell",
+        "prop_type": "ast",
+        "line": 2.5,
+        "direction": "Over",
+        "opp_full": "Boston Celtics"
+      },
+      "commence": "2026-12-12T01:10:00Z",
+      "ev": 0.057,
+      "p": 0.4719,
+      "open_odds": 124,
+      "close_odds": 124,
+      "close_line": 2.5
     }
   ]
 }

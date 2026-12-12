@@ -8818,7 +8818,7 @@
       "ev": 0.0821,
       "p": 0.5717,
       "open_odds": -112,
-      "close_odds": -112,
+      "close_odds": 102,
       "close_line": 7.5
     },
     {
@@ -8841,7 +8841,7 @@
       "ev": 0.1371,
       "p": 0.5797,
       "open_odds": -104,
-      "close_odds": -104,
+      "close_odds": -102,
       "close_line": 1.5
     },
     {
@@ -8864,7 +8864,7 @@
       "ev": 0.0974,
       "p": 0.5541,
       "open_odds": -102,
-      "close_odds": -102,
+      "close_odds": -108,
       "close_line": 10.5
     },
     {
@@ -8910,7 +8910,7 @@
       "ev": 0.0758,
       "p": 0.4269,
       "open_odds": 152,
-      "close_odds": 152,
+      "close_odds": 153,
       "close_line": 0.5
     },
     {
@@ -8956,7 +8956,7 @@
       "ev": 0.0786,
       "p": 0.5525,
       "open_odds": -105,
-      "close_odds": -105,
+      "close_odds": -106,
       "close_line": 5.5
     },
     {
@@ -9000,8 +9000,53 @@
       "ev": 0.1549,
       "p": 0.5915,
       "open_odds": -105,
-      "close_odds": -105,
-      "close_line": 227.5
+      "close_odds": -110,
+      "close_line": 228.5
+    },
+    {
+      "date": "2026-12-12",
+      "pick": "Nate Ament Under 13.5 PRA",
+      "odds": -115,
+      "grade": "A",
+      "type": "pra",
+      "result": "Pending",
+      "pl": null,
+      "meta": {
+        "kind": "prop",
+        "player": "Nate Ament",
+        "prop_type": "pra",
+        "line": 13.5,
+        "direction": "Under",
+        "opp_full": "Memphis Grizzlies"
+      },
+      "commence": "2026-12-12T22:10:00Z",
+      "ev": 0.1482,
+      "p": 0.6142,
+      "open_odds": -115,
+      "close_odds": -115,
+      "close_line": 13.5
+    },
+    {
+      "date": "2026-12-12",
+      "pick": "Under 233.5 (GSW @ CLE total)",
+      "odds": -106,
+      "grade": "A",
+      "type": "total",
+      "result": "Pending",
+      "pl": null,
+      "meta": {
+        "kind": "total",
+        "direction": "Under",
+        "line": 233.5,
+        "home_full": "Cleveland Cavaliers",
+        "away_full": "Golden State Warriors"
+      },
+      "commence": "2026-12-13T01:10:00Z",
+      "ev": 0.0872,
+      "p": 0.5594,
+      "open_odds": -106,
+      "close_odds": -106,
+      "close_line": 233.5
     }
   ]
 }

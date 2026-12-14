@@ -9258,8 +9258,8 @@
       "odds": -117,
       "grade": "A",
       "type": "pra",
-      "result": "Pending",
-      "pl": null,
+      "result": "Win",
+      "pl": 0.85,
       "meta": {
         "kind": "prop",
         "player": "Zach LaVine",
@@ -9363,7 +9363,7 @@
       "ev": 0.1142,
       "p": 0.5733,
       "open_odds": -106,
-      "close_odds": -106,
+      "close_odds": -105,
       "close_line": 210.5
     },
     {
@@ -9386,7 +9386,7 @@
       "ev": 0.1318,
       "p": 0.6288,
       "open_odds": -125,
-      "close_odds": -125,
+      "close_odds": -116,
       "close_line": 18.5
     },
     {
@@ -9409,8 +9409,8 @@
       "ev": 0.1877,
       "p": 0.6055,
       "open_odds": -104,
-      "close_odds": -104,
-      "close_line": 11.5
+      "close_odds": -106,
+      "close_line": 10.5
     },
     {
       "date": "2026-12-14",
@@ -9432,7 +9432,7 @@
       "ev": 0.1249,
       "p": 0.6089,
       "open_odds": -118,
-      "close_odds": -118,
+      "close_odds": -122,
       "close_line": 27.5
     },
     {
@@ -9501,8 +9501,8 @@
       "ev": 0.081,
       "p": 0.5459,
       "open_odds": -102,
-      "close_odds": -102,
-      "close_line": 7.5
+      "close_odds": -144,
+      "close_line": 8.5
     },
     {
       "date": "2026-12-14",
@@ -9546,7 +9546,7 @@
       "ev": 0.1737,
       "p": 0.6201,
       "open_odds": -112,
-      "close_odds": -112,
+      "close_odds": -114,
       "close_line": 16.5
     },
     {
@@ -9569,8 +9569,76 @@
       "ev": 0.1066,
       "p": 0.6081,
       "open_odds": -122,
-      "close_odds": -122,
+      "close_odds": -114,
       "close_line": 21.5
+    },
+    {
+      "date": "2026-12-14",
+      "pick": "WAS ML (WAS @ BOS moneyline)",
+      "odds": 360,
+      "grade": "B",
+      "type": "moneyline",
+      "result": "Pending",
+      "pl": null,
+      "meta": {
+        "kind": "ml",
+        "team_full": "Washington Wizards",
+        "opp_full": "Boston Celtics",
+        "home_full": "Boston Celtics",
+        "away_full": "Washington Wizards"
+      },
+      "commence": "2026-12-15T00:40:00Z",
+      "ev": 0.1882,
+      "p": 0.2583,
+      "open_odds": 360,
+      "close_odds": 360,
+      "close_line": null
+    },
+    {
+      "date": "2026-12-14",
+      "pick": "Cam Spencer Under 30.5 PRA",
+      "odds": -118,
+      "grade": "A",
+      "type": "pra",
+      "result": "Pending",
+      "pl": null,
+      "meta": {
+        "kind": "prop",
+        "player": "Cam Spencer",
+        "prop_type": "pra",
+        "line": 30.5,
+        "direction": "Under",
+        "opp_full": "Golden State Warriors"
+      },
+      "commence": "2026-12-15T01:10:00Z",
+      "ev": 0.0957,
+      "p": 0.5931,
+      "open_odds": -118,
+      "close_odds": -118,
+      "close_line": 30.5
+    },
+    {
+      "date": "2026-12-14",
+      "pick": "Collin Sexton Under 13.5 pts",
+      "odds": -102,
+      "grade": "A",
+      "type": "pts",
+      "result": "Pending",
+      "pl": null,
+      "meta": {
+        "kind": "prop",
+        "player": "Collin Sexton",
+        "prop_type": "pts",
+        "line": 13.5,
+        "direction": "Under",
+        "opp_full": "New Orleans Pelicans"
+      },
+      "commence": "2026-12-15T03:10:00Z",
+      "ev": 0.1131,
+      "p": 0.5621,
+      "open_odds": -102,
+      "close_odds": -102,
+      "close_line": 13.5
     }
   ]
 }

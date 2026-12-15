@@ -9683,7 +9683,7 @@
       "ev": 0.0827,
       "p": 0.4749,
       "open_odds": 128,
-      "close_odds": 128,
+      "close_odds": 107,
       "close_line": 1.5
     },
     {
@@ -9705,8 +9705,8 @@
       "ev": 0.1357,
       "p": 0.5817,
       "open_odds": -105,
-      "close_odds": -105,
-      "close_line": 231.5
+      "close_odds": -110,
+      "close_line": 234.5
     },
     {
       "date": "2026-12-15",

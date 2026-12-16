@@ -9751,8 +9751,8 @@
       "ev": 0.0774,
       "p": 0.4565,
       "open_odds": 136,
-      "close_odds": 136,
-      "close_line": 14.5
+      "close_odds": -120,
+      "close_line": 17.5
     },
     {
       "date": "2026-12-16",
@@ -9773,8 +9773,8 @@
       "ev": 0.1132,
       "p": 0.5754,
       "open_odds": -107,
-      "close_odds": -105,
-      "close_line": 232.5
+      "close_odds": -110,
+      "close_line": 227.5
     },
     {
       "date": "2026-12-16",
@@ -9796,7 +9796,7 @@
       "ev": 0.0962,
       "p": 0.453,
       "open_odds": 142,
-      "close_odds": 140,
+      "close_odds": -113,
       "close_line": 2.5
     },
     {
@@ -9819,8 +9819,8 @@
       "ev": 0.0975,
       "p": 0.5487,
       "open_odds": 100,
-      "close_odds": -104,
-      "close_line": 13.5
+      "close_odds": -113,
+      "close_line": 12.5
     },
     {
       "date": "2026-12-16",
@@ -9864,7 +9864,7 @@
       "ev": 0.1691,
       "p": 0.607,
       "open_odds": -108,
-      "close_odds": -108,
+      "close_odds": -105,
       "close_line": 236.5
     },
     {
@@ -9887,8 +9887,8 @@
       "ev": 0.0933,
       "p": 0.5521,
       "open_odds": -102,
-      "close_odds": -102,
-      "close_line": 2.5
+      "close_odds": -106,
+      "close_line": 1.5
     },
     {
       "date": "2026-12-16",
@@ -9910,7 +9910,7 @@
       "ev": 0.1165,
       "p": 0.5638,
       "open_odds": -102,
-      "close_odds": 102,
+      "close_odds": -113,
       "close_line": 20.5
     },
     {
@@ -9933,7 +9933,7 @@
       "ev": 0.1996,
       "p": 0.4916,
       "open_odds": 144,
-      "close_odds": 118,
+      "close_odds": 120,
       "close_line": 3.5
     },
     {
@@ -9956,8 +9956,8 @@
       "ev": 0.0904,
       "p": 0.5761,
       "open_odds": -112,
-      "close_odds": -112,
-      "close_line": -14.5
+      "close_odds": -105,
+      "close_line": -15.5
     },
     {
       "date": "2026-12-16",
@@ -9979,7 +9979,7 @@
       "ev": 0.0956,
       "p": 0.5689,
       "open_odds": -108,
-      "close_odds": -108,
+      "close_odds": -111,
       "close_line": 8.5
     },
     {
@@ -10002,8 +10002,8 @@
       "ev": 0.1619,
       "p": 0.5923,
       "open_odds": -104,
-      "close_odds": -104,
-      "close_line": 22.5
+      "close_odds": -108,
+      "close_line": 25.5
     },
     {
       "date": "2026-12-16",
@@ -10025,8 +10025,144 @@
       "ev": 0.0949,
       "p": 0.5833,
       "open_odds": -114,
+      "close_odds": -120,
+      "close_line": 20.5
+    },
+    {
+      "date": "2026-12-16",
+      "pick": "Over 210.5 (LAC @ CHA total)",
+      "odds": -108,
+      "grade": "A",
+      "type": "total",
+      "result": "Pending",
+      "pl": null,
+      "meta": {
+        "kind": "total",
+        "direction": "Over",
+        "line": 210.5,
+        "home_full": "Charlotte Hornets",
+        "away_full": "LA Clippers"
+      },
+      "commence": "2026-12-17T00:10:00Z",
+      "ev": 0.1236,
+      "p": 0.5834,
+      "open_odds": -108,
+      "close_odds": -108,
+      "close_line": 210.5
+    },
+    {
+      "date": "2026-12-16",
+      "pick": "Meleek Thomas Over 7.5 pts",
+      "odds": 101,
+      "grade": "A",
+      "type": "pts",
+      "result": "Pending",
+      "pl": null,
+      "meta": {
+        "kind": "prop",
+        "player": "Meleek Thomas",
+        "prop_type": "pts",
+        "line": 7.5,
+        "direction": "Over",
+        "opp_full": "Orlando Magic"
+      },
+      "commence": "2026-12-17T00:10:00Z",
+      "ev": 0.1304,
+      "p": 0.5624,
+      "open_odds": 101,
+      "close_odds": 101,
+      "close_line": 7.5
+    },
+    {
+      "date": "2026-12-16",
+      "pick": "Goga Bitadze Under 18.5 PRA",
+      "odds": -114,
+      "grade": "A",
+      "type": "pra",
+      "result": "Pending",
+      "pl": null,
+      "meta": {
+        "kind": "prop",
+        "player": "Goga Bitadze",
+        "prop_type": "pra",
+        "line": 18.5,
+        "direction": "Under",
+        "opp_full": "Cleveland Cavaliers"
+      },
+      "commence": "2026-12-17T00:10:00Z",
+      "ev": 0.1027,
+      "p": 0.5874,
+      "open_odds": -114,
       "close_odds": -114,
       "close_line": 18.5
+    },
+    {
+      "date": "2026-12-16",
+      "pick": "GSW +6.5 (GSW @ IND spread)",
+      "odds": -105,
+      "grade": "A",
+      "type": "spread",
+      "result": "Pending",
+      "pl": null,
+      "meta": {
+        "kind": "spread",
+        "line": 6.5,
+        "team_full": "Golden State Warriors",
+        "opp_full": "Indiana Pacers",
+        "home_full": "Indiana Pacers",
+        "away_full": "Golden State Warriors"
+      },
+      "commence": "2026-12-17T00:10:00Z",
+      "ev": 0.0956,
+      "p": 0.5612,
+      "open_odds": -105,
+      "close_odds": -105,
+      "close_line": 6.5
+    },
+    {
+      "date": "2026-12-16",
+      "pick": "Kelly Oubre Jr. Over 17.5 PRA",
+      "odds": -105,
+      "grade": "A",
+      "type": "pra",
+      "result": "Pending",
+      "pl": null,
+      "meta": {
+        "kind": "prop",
+        "player": "Kelly Oubre Jr.",
+        "prop_type": "pra",
+        "line": 17.5,
+        "direction": "Over",
+        "opp_full": "Golden State Warriors"
+      },
+      "commence": "2026-12-17T00:10:00Z",
+      "ev": 0.106,
+      "p": 0.5665,
+      "open_odds": -105,
+      "close_odds": -105,
+      "close_line": 17.5
+    },
+    {
+      "date": "2026-12-16",
+      "pick": "CHI ML (UTA @ CHI moneyline)",
+      "odds": -108,
+      "grade": "A",
+      "type": "moneyline",
+      "result": "Pending",
+      "pl": null,
+      "meta": {
+        "kind": "ml",
+        "team_full": "Chicago Bulls",
+        "opp_full": "Utah Jazz",
+        "home_full": "Chicago Bulls",
+        "away_full": "Utah Jazz"
+      },
+      "commence": "2026-12-17T01:10:00Z",
+      "ev": 0.1499,
+      "p": 0.5971,
+      "open_odds": -108,
+      "close_odds": -108,
+      "close_line": null
     }
   ]
 }

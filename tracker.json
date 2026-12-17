@@ -9737,8 +9737,8 @@
       "odds": 136,
       "grade": "A",
       "type": "pra",
-      "result": "Pending",
-      "pl": null,
+      "result": "Loss",
+      "pl": -1.0,
       "meta": {
         "kind": "prop",
         "player": "Khaman Maluach",
@@ -9760,8 +9760,8 @@
       "odds": -107,
       "grade": "A",
       "type": "total",
-      "result": "Pending",
-      "pl": null,
+      "result": "Loss",
+      "pl": -1.0,
       "meta": {
         "kind": "total",
         "direction": "Under",
@@ -10034,8 +10034,8 @@
       "odds": -108,
       "grade": "A",
       "type": "total",
-      "result": "Pending",
-      "pl": null,
+      "result": "Loss",
+      "pl": -1.0,
       "meta": {
         "kind": "total",
         "direction": "Over",
@@ -10102,8 +10102,8 @@
       "odds": -105,
       "grade": "A",
       "type": "spread",
-      "result": "Pending",
-      "pl": null,
+      "result": "Loss",
+      "pl": -1.0,
       "meta": {
         "kind": "spread",
         "line": 6.5,

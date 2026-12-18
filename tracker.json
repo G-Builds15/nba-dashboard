@@ -10274,7 +10274,7 @@
       "ev": 0.2148,
       "p": 0.6363,
       "open_odds": -110,
-      "close_odds": -110,
+      "close_odds": -107,
       "close_line": 234.5
     },
     {
@@ -10297,8 +10297,31 @@
       "ev": 0.1293,
       "p": 0.5915,
       "open_odds": -110,
-      "close_odds": -110,
+      "close_odds": -115,
       "close_line": 23.5
+    },
+    {
+      "date": "2026-12-17",
+      "pick": "ATL +4.5 (ATL @ DEN spread)",
+      "odds": -105,
+      "grade": "A",
+      "type": "spread",
+      "result": "Pending",
+      "pl": null,
+      "meta": {
+        "kind": "spread",
+        "line": 4.5,
+        "team_full": "Atlanta Hawks",
+        "opp_full": "Denver Nuggets",
+        "home_full": "Denver Nuggets",
+        "away_full": "Atlanta Hawks"
+      },
+      "commence": "2026-12-18T02:10:00Z",
+      "ev": 0.1395,
+      "p": 0.5837,
+      "open_odds": -105,
+      "close_odds": -105,
+      "close_line": 4.5
     }
   ]
 }

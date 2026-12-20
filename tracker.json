@@ -10731,8 +10731,31 @@
       "ev": 0.0774,
       "p": 0.4942,
       "open_odds": 118,
-      "close_odds": 118,
-      "close_line": 5.5
+      "close_odds": 120,
+      "close_line": 6.5
+    },
+    {
+      "date": "2026-12-19",
+      "pick": "Collin Sexton Under 19.5 PRA",
+      "odds": -104,
+      "grade": "A",
+      "type": "pra",
+      "result": "Pending",
+      "pl": null,
+      "meta": {
+        "kind": "prop",
+        "player": "Collin Sexton",
+        "prop_type": "pra",
+        "line": 19.5,
+        "direction": "Under",
+        "opp_full": "Denver Nuggets"
+      },
+      "commence": "2026-12-20T02:10:00Z",
+      "ev": 0.198,
+      "p": 0.6107,
+      "open_odds": -104,
+      "close_odds": -104,
+      "close_line": 19.5
     }
   ]
 }

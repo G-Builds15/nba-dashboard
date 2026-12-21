@@ -10763,8 +10763,8 @@
       "odds": 155,
       "grade": "A",
       "type": "ast",
-      "result": "Pending",
-      "pl": null,
+      "result": "Win",
+      "pl": 1.55,
       "meta": {
         "kind": "prop",
         "player": "Tari Eason",
@@ -10786,8 +10786,8 @@
       "odds": 105,
       "grade": "A",
       "type": "pra",
-      "result": "Pending",
-      "pl": null,
+      "result": "Win",
+      "pl": 1.05,
       "meta": {
         "kind": "prop",
         "player": "Allen Graves",
@@ -10809,8 +10809,8 @@
       "odds": 100,
       "grade": "A",
       "type": "pts",
-      "result": "Pending",
-      "pl": null,
+      "result": "Win",
+      "pl": 1.0,
       "meta": {
         "kind": "prop",
         "player": "Ryan Dunn",
@@ -10957,8 +10957,8 @@
       "ev": 0.1301,
       "p": 0.5868,
       "open_odds": -108,
-      "close_odds": -108,
-      "close_line": 10.5
+      "close_odds": -132,
+      "close_line": 9.5
     },
     {
       "date": "2026-12-20",
@@ -10980,8 +10980,8 @@
       "ev": 0.2827,
       "p": 0.6719,
       "open_odds": -110,
-      "close_odds": -110,
-      "close_line": 17.5
+      "close_odds": -111,
+      "close_line": 14.5
     }
   ]
 }

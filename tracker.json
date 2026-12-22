@@ -11324,8 +11324,8 @@
       "ev": 0.0839,
       "p": 0.6085,
       "open_odds": -128,
-      "close_odds": -128,
-      "close_line": 9.5
+      "close_odds": 104,
+      "close_line": 8.5
     },
     {
       "date": "2026-12-22",
@@ -11347,7 +11347,7 @@
       "ev": 0.1209,
       "p": 0.582,
       "open_odds": -108,
-      "close_odds": -108,
+      "close_odds": -116,
       "close_line": 18.5
     },
     {
@@ -11370,7 +11370,7 @@
       "ev": 0.0573,
       "p": 0.5234,
       "open_odds": 102,
-      "close_odds": 102,
+      "close_odds": -104,
       "close_line": 1.5
     },
     {
@@ -11393,8 +11393,8 @@
       "ev": 0.0616,
       "p": 0.5386,
       "open_odds": -103,
-      "close_odds": -103,
-      "close_line": 11.5
+      "close_odds": -125,
+      "close_line": 12.5
     },
     {
       "date": "2026-12-22",
@@ -11415,8 +11415,8 @@
       "ev": 0.1159,
       "p": 0.5794,
       "open_odds": -108,
-      "close_odds": -108,
-      "close_line": 227.5
+      "close_odds": -105,
+      "close_line": 222.5
     },
     {
       "date": "2026-12-22",
@@ -11438,8 +11438,77 @@
       "ev": 0.1181,
       "p": 0.5753,
       "open_odds": -106,
-      "close_odds": -106,
+      "close_odds": -114,
       "close_line": 18.5
+    },
+    {
+      "date": "2026-12-22",
+      "pick": "Collin Murray-Boyles Under 23.5 PRA",
+      "odds": -113,
+      "grade": "A",
+      "type": "pra",
+      "result": "Pending",
+      "pl": null,
+      "meta": {
+        "kind": "prop",
+        "player": "Collin Murray-Boyles",
+        "prop_type": "pra",
+        "line": 23.5,
+        "direction": "Under",
+        "opp_full": "Washington Wizards"
+      },
+      "commence": "2026-12-23T00:10:00Z",
+      "ev": 0.0901,
+      "p": 0.5783,
+      "open_odds": -113,
+      "close_odds": -113,
+      "close_line": 23.5
+    },
+    {
+      "date": "2026-12-22",
+      "pick": "Paul Reed Jr Under 21.5 PRA",
+      "odds": -122,
+      "grade": "B",
+      "type": "pra",
+      "result": "Pending",
+      "pl": null,
+      "meta": {
+        "kind": "prop",
+        "player": "Paul Reed Jr",
+        "prop_type": "pra",
+        "line": 21.5,
+        "direction": "Under",
+        "opp_full": "Oklahoma City Thunder"
+      },
+      "commence": "2026-12-23T01:10:00Z",
+      "ev": 0.0491,
+      "p": 0.5765,
+      "open_odds": -122,
+      "close_odds": -122,
+      "close_line": 21.5
+    },
+    {
+      "date": "2026-12-22",
+      "pick": "Morez Johnson Jr. Under 9.5 pts",
+      "odds": 102,
+      "grade": "A",
+      "type": "pts",
+      "result": "Pending",
+      "pl": null,
+      "meta": {
+        "kind": "prop",
+        "player": "Morez Johnson Jr.",
+        "prop_type": "pts",
+        "line": 9.5,
+        "direction": "Under",
+        "opp_full": "Golden State Warriors"
+      },
+      "commence": "2026-12-23T03:40:00Z",
+      "ev": 0.1299,
+      "p": 0.5594,
+      "open_odds": 102,
+      "close_odds": 102,
+      "close_line": 9.5
     }
   ]
 }

@@ -11416,7 +11416,7 @@
       "p": 0.5794,
       "open_odds": -108,
       "close_odds": -105,
-      "close_line": 222.5
+      "close_line": 221.5
     },
     {
       "date": "2026-12-22",
@@ -11438,7 +11438,7 @@
       "ev": 0.1181,
       "p": 0.5753,
       "open_odds": -106,
-      "close_odds": -114,
+      "close_odds": 100,
       "close_line": 18.5
     },
     {
@@ -11507,8 +11507,31 @@
       "ev": 0.1299,
       "p": 0.5594,
       "open_odds": 102,
-      "close_odds": 102,
-      "close_line": 9.5
+      "close_odds": -128,
+      "close_line": 10.5
+    },
+    {
+      "date": "2026-12-22",
+      "pick": "Brandon Williams Under 3.5 ast",
+      "odds": -136,
+      "grade": "A",
+      "type": "ast",
+      "result": "Pending",
+      "pl": null,
+      "meta": {
+        "kind": "prop",
+        "player": "Brandon Williams",
+        "prop_type": "ast",
+        "line": 3.5,
+        "direction": "Under",
+        "opp_full": "Dallas Mavericks"
+      },
+      "commence": "2026-12-23T03:40:00Z",
+      "ev": 0.0824,
+      "p": 0.6238,
+      "open_odds": -136,
+      "close_odds": -136,
+      "close_line": 3.5
     }
   ]
 }

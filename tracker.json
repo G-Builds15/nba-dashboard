@@ -11827,6 +11827,141 @@
       "open_odds": -112,
       "close_odds": -120,
       "close_line": 10.5
+    },
+    {
+      "date": "2026-12-25",
+      "pick": "Quentin Grimes Under 3.5 reb",
+      "odds": 130,
+      "grade": "A",
+      "type": "reb",
+      "result": "Pending",
+      "pl": null,
+      "meta": {
+        "kind": "prop",
+        "player": "Quentin Grimes",
+        "prop_type": "reb",
+        "line": 3.5,
+        "direction": "Under",
+        "opp_full": "Philadelphia 76ers"
+      },
+      "commence": "2026-12-25T22:00:00Z",
+      "ev": 0.1466,
+      "p": 0.4985,
+      "open_odds": 130,
+      "close_odds": 130,
+      "close_line": 3.5
+    },
+    {
+      "date": "2026-12-25",
+      "pick": "Collin Sexton Under 18.5 PRA",
+      "odds": -118,
+      "grade": "A",
+      "type": "pra",
+      "result": "Pending",
+      "pl": null,
+      "meta": {
+        "kind": "prop",
+        "player": "Collin Sexton",
+        "prop_type": "pra",
+        "line": 18.5,
+        "direction": "Under",
+        "opp_full": "Philadelphia 76ers"
+      },
+      "commence": "2026-12-25T22:00:00Z",
+      "ev": 0.1436,
+      "p": 0.619,
+      "open_odds": -118,
+      "close_odds": -118,
+      "close_line": 18.5
+    },
+    {
+      "date": "2026-12-25",
+      "pick": "Under 223.5 (OKC @ MIN total)",
+      "odds": -112,
+      "grade": "A",
+      "type": "total",
+      "result": "Pending",
+      "pl": null,
+      "meta": {
+        "kind": "total",
+        "direction": "Under",
+        "line": 223.5,
+        "home_full": "Minnesota Timberwolves",
+        "away_full": "Oklahoma City Thunder"
+      },
+      "commence": "2026-12-26T01:00:00Z",
+      "ev": 0.1023,
+      "p": 0.5824,
+      "open_odds": -112,
+      "close_odds": -112,
+      "close_line": 223.5
+    },
+    {
+      "date": "2026-12-25",
+      "pick": "Jaylen Clark Under 14.5 PRA",
+      "odds": -115,
+      "grade": "A",
+      "type": "pra",
+      "result": "Pending",
+      "pl": null,
+      "meta": {
+        "kind": "prop",
+        "player": "Jaylen Clark",
+        "prop_type": "pra",
+        "line": 14.5,
+        "direction": "Under",
+        "opp_full": "Oklahoma City Thunder"
+      },
+      "commence": "2026-12-26T01:00:00Z",
+      "ev": 0.1794,
+      "p": 0.6308,
+      "open_odds": -115,
+      "close_odds": -115,
+      "close_line": 14.5
+    },
+    {
+      "date": "2026-12-25",
+      "pick": "GSW ML (DEN @ GSW moneyline)",
+      "odds": 155,
+      "grade": "A",
+      "type": "moneyline",
+      "result": "Pending",
+      "pl": null,
+      "meta": {
+        "kind": "ml",
+        "team_full": "Golden State Warriors",
+        "opp_full": "Denver Nuggets",
+        "home_full": "Golden State Warriors",
+        "away_full": "Denver Nuggets"
+      },
+      "commence": "2026-12-26T03:30:00Z",
+      "ev": 0.2682,
+      "p": 0.4974,
+      "open_odds": 155,
+      "close_odds": 155,
+      "close_line": null
+    },
+    {
+      "date": "2026-12-25",
+      "pick": "Under 235.5 (DEN @ GSW total)",
+      "odds": -105,
+      "grade": "A",
+      "type": "total",
+      "result": "Pending",
+      "pl": null,
+      "meta": {
+        "kind": "total",
+        "direction": "Under",
+        "line": 235.5,
+        "home_full": "Golden State Warriors",
+        "away_full": "Denver Nuggets"
+      },
+      "commence": "2026-12-26T03:30:00Z",
+      "ev": 0.2313,
+      "p": 0.6307,
+      "open_odds": -105,
+      "close_odds": -105,
+      "close_line": 235.5
     }
   ]
 }

@@ -11834,8 +11834,8 @@
       "odds": 130,
       "grade": "A",
       "type": "reb",
-      "result": "Pending",
-      "pl": null,
+      "result": "Win",
+      "pl": 1.3,
       "meta": {
         "kind": "prop",
         "player": "Quentin Grimes",
@@ -11857,8 +11857,8 @@
       "odds": -118,
       "grade": "A",
       "type": "pra",
-      "result": "Pending",
-      "pl": null,
+      "result": "Loss",
+      "pl": -1.0,
       "meta": {
         "kind": "prop",
         "player": "Collin Sexton",
@@ -11938,7 +11938,7 @@
       "ev": 0.2682,
       "p": 0.4974,
       "open_odds": 155,
-      "close_odds": 155,
+      "close_odds": 138,
       "close_line": null
     },
     {
@@ -11960,8 +11960,31 @@
       "ev": 0.2313,
       "p": 0.6307,
       "open_odds": -105,
-      "close_odds": -105,
-      "close_line": 235.5
+      "close_odds": -108,
+      "close_line": 236.5
+    },
+    {
+      "date": "2026-12-25",
+      "pick": "GSW +3.5 (DEN @ GSW spread)",
+      "odds": -102,
+      "grade": "A",
+      "type": "spread",
+      "result": "Pending",
+      "pl": null,
+      "meta": {
+        "kind": "spread",
+        "line": 3.5,
+        "team_full": "Golden State Warriors",
+        "opp_full": "Denver Nuggets",
+        "home_full": "Golden State Warriors",
+        "away_full": "Denver Nuggets"
+      },
+      "commence": "2026-12-26T03:40:00Z",
+      "ev": 0.2544,
+      "p": 0.6334,
+      "open_odds": -102,
+      "close_odds": -102,
+      "close_line": 3.5
     }
   ]
 }

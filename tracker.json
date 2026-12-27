@@ -11992,8 +11992,8 @@
       "odds": -117,
       "grade": "A",
       "type": "pra",
-      "result": "Pending",
-      "pl": null,
+      "result": "Loss",
+      "pl": -1.0,
       "meta": {
         "kind": "prop",
         "player": "Dennis Schroder",
@@ -12015,8 +12015,8 @@
       "odds": -126,
       "grade": "A",
       "type": "pra",
-      "result": "Pending",
-      "pl": null,
+      "result": "Win",
+      "pl": 0.79,
       "meta": {
         "kind": "prop",
         "player": "Ryan Kalkbrenner",
@@ -12038,8 +12038,8 @@
       "odds": -112,
       "grade": "A",
       "type": "total",
-      "result": "Pending",
-      "pl": null,
+      "result": "Win",
+      "pl": 0.89,
       "meta": {
         "kind": "total",
         "direction": "Under",
@@ -12142,8 +12142,8 @@
       "ev": 0.1351,
       "p": 0.5841,
       "open_odds": -106,
-      "close_odds": -106,
-      "close_line": 14.5
+      "close_odds": -127,
+      "close_line": 15.5
     },
     {
       "date": "2026-12-26",
@@ -12165,8 +12165,31 @@
       "ev": 0.1572,
       "p": 0.5382,
       "open_odds": 115,
-      "close_odds": 115,
+      "close_odds": 111,
       "close_line": 3.5
+    },
+    {
+      "date": "2026-12-26",
+      "pick": "Keaton Wagler Under 22.5 PRA",
+      "odds": -110,
+      "grade": "A",
+      "type": "pra",
+      "result": "Pending",
+      "pl": null,
+      "meta": {
+        "kind": "prop",
+        "player": "Keaton Wagler",
+        "prop_type": "pra",
+        "line": 22.5,
+        "direction": "Under",
+        "opp_full": "Memphis Grizzlies"
+      },
+      "commence": "2026-12-27T03:40:00Z",
+      "ev": 0.1438,
+      "p": 0.5991,
+      "open_odds": -110,
+      "close_odds": -110,
+      "close_line": 22.5
     }
   ]
 }

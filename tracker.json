@@ -12197,8 +12197,8 @@
       "odds": -104,
       "grade": "A",
       "type": "pra",
-      "result": "Pending",
-      "pl": null,
+      "result": "Loss",
+      "pl": -1.0,
       "meta": {
         "kind": "prop",
         "player": "Nikola Topic",
@@ -12220,8 +12220,8 @@
       "odds": -107,
       "grade": "A",
       "type": "total",
-      "result": "Pending",
-      "pl": null,
+      "result": "Loss",
+      "pl": -1.0,
       "meta": {
         "kind": "total",
         "direction": "Under",

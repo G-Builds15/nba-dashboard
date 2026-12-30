@@ -12605,8 +12605,8 @@
       "odds": -105,
       "grade": "A",
       "type": "total",
-      "result": "Pending",
-      "pl": null,
+      "result": "Win",
+      "pl": 0.95,
       "meta": {
         "kind": "total",
         "direction": "Under",
@@ -12627,8 +12627,8 @@
       "odds": -106,
       "grade": "A",
       "type": "pra",
-      "result": "Pending",
-      "pl": null,
+      "result": "Loss",
+      "pl": -1.0,
       "meta": {
         "kind": "prop",
         "player": "Tre Jones",
@@ -12650,8 +12650,8 @@
       "odds": 116,
       "grade": "A",
       "type": "reb",
-      "result": "Pending",
-      "pl": null,
+      "result": "Loss",
+      "pl": -1.0,
       "meta": {
         "kind": "prop",
         "player": "Wendell Carter Jr",
@@ -12673,8 +12673,8 @@
       "odds": -113,
       "grade": "A",
       "type": "pra",
-      "result": "Pending",
-      "pl": null,
+      "result": "Loss",
+      "pl": -1.0,
       "meta": {
         "kind": "prop",
         "player": "Aaron Gordon",
@@ -12696,8 +12696,8 @@
       "odds": -125,
       "grade": "A",
       "type": "pra",
-      "result": "Pending",
-      "pl": null,
+      "result": "Win",
+      "pl": 0.8,
       "meta": {
         "kind": "prop",
         "player": "Andrew Nembhard",
@@ -12778,8 +12778,8 @@
       "ev": 0.1202,
       "p": 0.5764,
       "open_odds": -106,
-      "close_odds": -106,
-      "close_line": 22.5
+      "close_odds": -115,
+      "close_line": 24.5
     },
     {
       "date": "2026-12-29",
@@ -12801,8 +12801,8 @@
       "ev": 0.1001,
       "p": 0.5812,
       "open_odds": -112,
-      "close_odds": -112,
-      "close_line": 20.5
+      "close_odds": -120,
+      "close_line": 19.5
     },
     {
       "date": "2026-12-29",
@@ -12823,8 +12823,54 @@
       "ev": 0.2709,
       "p": 0.31,
       "open_odds": 310,
-      "close_odds": 310,
+      "close_odds": 380,
       "close_line": null
+    },
+    {
+      "date": "2026-12-29",
+      "pick": "Scoot Henderson Over 11.5 PRA",
+      "odds": -115,
+      "grade": "A",
+      "type": "pra",
+      "result": "Pending",
+      "pl": null,
+      "meta": {
+        "kind": "prop",
+        "player": "Scoot Henderson",
+        "prop_type": "pra",
+        "line": 11.5,
+        "direction": "Over",
+        "opp_full": "Brooklyn Nets"
+      },
+      "commence": "2026-12-30T03:10:00Z",
+      "ev": 0.2286,
+      "p": 0.6572,
+      "open_odds": -115,
+      "close_odds": -115,
+      "close_line": 11.5
+    },
+    {
+      "date": "2026-12-29",
+      "pick": "Quentin Grimes Over 1.5 3PM",
+      "odds": 138,
+      "grade": "A",
+      "type": "3pm",
+      "result": "Pending",
+      "pl": null,
+      "meta": {
+        "kind": "prop",
+        "player": "Quentin Grimes",
+        "prop_type": "3pm",
+        "line": 1.5,
+        "direction": "Over",
+        "opp_full": "Houston Rockets"
+      },
+      "commence": "2026-12-30T03:40:00Z",
+      "ev": 0.1368,
+      "p": 0.4776,
+      "open_odds": 138,
+      "close_odds": 138,
+      "close_line": 1.5
     }
   ]
 }

@@ -13176,8 +13176,8 @@
       "odds": -102,
       "grade": "A",
       "type": "spread",
-      "result": "Pending",
-      "pl": null,
+      "result": "Loss",
+      "pl": -1.0,
       "meta": {
         "kind": "spread",
         "line": 11.5,
